@@ -1,0 +1,10 @@
+name: conversation_summary
+display_name: Conversation Summary
+description: Cross-session intelligence — summarize conversations and surface relevant context across users
+category: Memory
+icon: brain
+color: teal
+version: "1.0"
+database: true
+
+credentials: []
