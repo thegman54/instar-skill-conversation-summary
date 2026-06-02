@@ -8,3 +8,35 @@ version: "1.0"
 database: true
 
 credentials: []
+
+admin:
+  type: review
+  label: "Review Summaries"
+  list_endpoint: /summaries
+  update_endpoint: /summaries/{id}
+  columns:
+    - field: summary
+      label: Summary
+      truncate: 200
+    - field: slug
+      label: Slug
+    - field: source
+      label: Source
+    - field: user_label
+      label: User
+    - field: topics
+      label: Topics
+      format: tags
+    - field: created_at
+      label: Created
+      format: date
+  statuses:
+    - value: pending
+      label: Pending
+      actions: [approve, reject]
+    - value: approved
+      label: Approved
+      actions: [reject]
+    - value: rejected
+      label: Rejected
+      actions: [approve]
